@@ -1,0 +1,7 @@
+/* Режим «скрыть онлайн». Всё завязано на класс на <html>, который ставит hide.js */
+html.tvs-hide-online [data-a-target="animated-channel-viewers-count"],
+html.tvs-hide-online [data-a-target="channel-viewers-count"],
+html.tvs-hide-online [data-a-target="side-nav-live-status"],
+html.tvs-hide-online [data-tvs-hidden] {
+  display: none !important;
+}

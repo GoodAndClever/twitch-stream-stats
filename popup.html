@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Twitch Stream Stats</h1>
+
+  <label class="row">
+    <input type="checkbox" data-key="hideOnline">
+    <span>
+      <b>Скрыть всё про онлайн</b>
+      <small>Счётчики зрителей на странице, в боковой панели и в списках, а также онлайн в панели статистики.</small>
+    </span>
+  </label>
+
+  <label class="row">
+    <input type="checkbox" data-key="showOverlay">
+    <span>
+      <b>Показывать панель статистики</b>
+      <small>Плавающая панель на странице канала.</small>
+    </span>
+  </label>
+
+  <label class="row">
+    <input type="checkbox" data-key="thirdPartyEmotes">
+    <span>
+      <b>Учитывать 7TV, BTTV и FFZ</b>
+      <small>Нужно для точной доли сообщений «только эмоуты». Расширение запросит списки эмоутов у их публичных API. Применится при следующем заходе на канал.</small>
+    </span>
+  </label>
+
+  <button id="reset">Вернуть панель на место</button>
+  <script src="popup.js"></script>
+</body>
+</html>
